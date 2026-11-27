@@ -218,12 +218,10 @@
   }
   .grant-card h4{margin:0 0 10px;font-family:var(--display);font-size:1.05rem;font-weight:600;line-height:1.3;}
   .spec-row{
-    display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;align-items:start;
-    font-family:var(--mono);font-size:11.5px;line-height:1.5;
+    display:flex;justify-content:space-between;font-family:var(--mono);font-size:11.5px;
     padding:6px 0;border-top:1px dashed var(--line);color:var(--ink-dim);
   }
-  .spec-row span:first-child{white-space:nowrap;}
-  .spec-row span:last-child{color:var(--ink);text-align:right;}
+  .spec-row span:last-child{color:var(--ink);}
 
   /* ---------- EXPERIENCE TIMELINE ---------- */
   .timeline{position:relative;margin-top:8px;padding-left:28px;border-left:1px solid var(--line);}
@@ -240,21 +238,17 @@
   .t-item li{margin-bottom:4px;}
 
   /* ---------- TEACHING ---------- */
-  .teach-compact{display:flex;flex-direction:column;gap:22px;}
-  .teach-block{border-top:1px solid var(--line);padding-top:14px;}
-  .teach-block h4{
+  .teach-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;}
+  @media (max-width:760px){.teach-grid{grid-template-columns:1fr;}}
+  .teach-grid h4{
     font-family:var(--mono);font-size:11.5px;text-transform:uppercase;letter-spacing:.08em;
-    color:var(--blue);margin:0 0 10px;display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;
+    color:var(--blue);margin:0 0 14px;
   }
-  .teach-block h4 span{color:var(--ink-dim);text-transform:none;letter-spacing:.02em;}
-  .teach-row{display:grid;grid-template-columns:130px 1fr;gap:12px;align-items:start;margin-bottom:8px;}
-  @media (max-width:640px){.teach-row{grid-template-columns:1fr;gap:4px;}}
-  .teach-row .lvl{font-family:var(--mono);font-size:11px;color:var(--ink-dim);padding-top:5px;}
-  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px;}
-  .chips li{
-    font-size:.84rem;color:var(--ink);padding:3px 10px;border:1px solid var(--line);
-    border-radius:999px;line-height:1.5;
+  .course-list{list-style:none;margin:0;padding:0;}
+  .course-list li{
+    font-size:.92rem;padding:9px 0;border-bottom:1px solid var(--line);color:var(--ink);
   }
+  .course-list li small{display:block;color:var(--ink-dim);font-size:.78rem;margin-top:2px;}
 
   /* ---------- PUBLICATIONS ---------- */
   .pub-cat{margin-bottom:36px;}
@@ -353,7 +347,7 @@
       <p class="eyebrow">Department of Mechanical Engineering — Batman University</p>
       <h1 class="name">Onur Denizhan, Ph.D.</h1>
       <p class="role-line">
-        <strong>Associate Professor</strong> studying the kinematics, synthesis, and optimization
+        <strong>Assistant Professor</strong> studying the kinematics, synthesis, and optimization
         of mechanisms — from four-bar linkages and compound bows to origami-inspired
         and AI-assisted mechanism design.
       </p>
@@ -411,7 +405,7 @@
     </div>
     <div class="about-grid">
       <div class="bio">
-        <p>Onur Denizhan is an Associate Professor in the Department of Mechanical Engineering at Batman University, where he leads a robotics research laboratory focused on the analysis, synthesis, and optimization of mechanisms. His work spans classical kinematics — four-bar linkages, cam systems, and static balancing — as well as robotic manipulator dynamics, origami-inspired compliant mechanisms, and the application of artificial intelligence and neural networks to mechanism design and analysis.</p>
+        <p>Onur Denizhan is an Assistant Professor in the Department of Mechanical Engineering at Batman University, where he leads a robotics research laboratory focused on the analysis, synthesis, and optimization of mechanisms. His work spans classical kinematics — four-bar linkages, cam systems, and static balancing — as well as robotic manipulator dynamics, origami-inspired compliant mechanisms, and the application of artificial intelligence and neural networks to mechanism design and analysis.</p>
         <p>He earned his Ph.D. in Mechanical Engineering &amp; Mechanics from Lehigh University in 2021, advised by Prof. Meng-Sang Chew, following an M.Sc. at Lehigh and doctoral research at Columbia University on a robotic spine brace project under Prof. Sunil K. Agrawal. Since 2021, he has supervised graduate research at Batman University and served across departmental, university, and international committees, including the IFToMM Young Faculty Group and, since 2026, the IFToMM Technical Committee for Linkages and Mechanical Control.</p>
         <p>Beyond the lab, he teaches courses spanning mechanisms, dynamics, control, robotics, and computer-aided design at both the undergraduate and graduate level, and is a Scientific Publication Incentive Award recipient from TÜBİTAK.</p>
       </div>
@@ -420,7 +414,7 @@
         <h3>Quick Facts</h3>
         <dl>
           <dt>Position</dt>
-          <dd>Associate Professor, Mechanical Engineering</dd>
+          <dd>Assistant Professor, Mechanical Engineering</dd>
           <dt>Institution</dt>
           <dd>Batman University, Türkiye</dd>
           <dt>Ph.D.</dt>
@@ -478,14 +472,6 @@
       <span class="tag">Engineering education</span>
     </div>
     <div class="grant-grid">
-        <div class="grant-card">
-          <h4>Applications of Artificial Intelligence and Deep Learning in Engineering</h4>
-          <div class="spec-row"><span>Role</span><span>Instructor</span></div>
-          <div class="spec-row"><span>Project ID</span><span>TÜBİTAK 2237-A Scientific Educational Activities Support</span></div>
-          <div class="spec-row"><span>Support</span><span>The Scientific and Technological Research Council of Türkiye (TÜBİTAK)</span></div>
-          <div class="spec-row"><span>Budget</span><span>250,000 TRY</span></div>
-          <div class="spec-row"><span>Duration</span><span>Oct 13 – Oct 15, 2026 (3 days)</span></div>
-        </div>
       <div class="grant-card">
         <h4>Selective Recovery of Critical Metals from Waste LiCoO₂ Batteries Using Green Hydrometallurgical Approaches and AI-Based Process Optimization</h4>
         <div class="spec-row"><span>Role</span><span>Researcher</span></div>
@@ -515,12 +501,7 @@
     </div>
     <div class="timeline">
       <div class="t-item">
-        <div class="t-date">SEP 2026 — PRESENT</div>
-        <h4>Associate Professor</h4>
-        <div class="org">Department of Mechanical Engineering, Batman University</div>
-      </div>
-      <div class="t-item">
-        <div class="t-date">FEB 2024 — SEP 2026</div>
+        <div class="t-date">FEB 2024 — PRESENT</div>
         <h4>Assistant Professor</h4>
         <div class="org">Department of Mechanical Engineering, Batman University</div>
       </div>
@@ -578,30 +559,38 @@
       <h2 class="sec-title">Teaching</h2>
       <span class="sec-sub">Mechanisms · dynamics · control · robotics · AI in engineering</span>
     </div>
-    <div class="teach-compact">
-      <div class="teach-block">
-        <h4>Batman University <span>Instructor · Spring 2022 – Present</span></h4>
-        <div class="teach-row"><span class="lvl">Graduate</span><ul class="chips">
-          <li>Autonomous Mobile Robots</li><li>Robot Analysis</li><li>Information Management</li>
-        </ul></div>
-        <div class="teach-row"><span class="lvl">Undergraduate</span><ul class="chips">
-          <li>Computer Supported Technical Drawings</li><li>Artificial Neural Networks</li><li>Engineering Mechanics</li><li>Automatic Control</li><li>Strength of Materials</li><li>Probability and Statistics</li><li>Computer Programming</li><li>Machine Laboratory II</li><li>Graduation Project</li><li>Vocational English</li>
-        </ul></div>
-        <div class="teach-row"><span class="lvl">Associate degree</span><ul class="chips">
-          <li>Computer Supported Design I</li><li>Computer Supported Design II</li>
-        </ul></div>
+    <div class="teach-grid">
+      <div>
+        <h4>Batman University — Instructor (Spring 2022 – Present)</h4>
+        <ul class="course-list">
+          <li>Computer Supported Design I <small>Associate-degree</small></li>
+          <li>Computer Supported Design II <small>Associate-degree</small></li>
+          <li>Computer Supported Technical Drawings <small>Undergraduate</small></li>
+          <li>Artificial Neural Networks <small>Undergraduate</small></li>
+          <li>Engineering Mechanics <small>Undergraduate</small></li>
+          <li>Automatic Control <small>Undergraduate</small></li>
+          <li>Strength of Materials <small>Undergraduate</small></li>
+          <li>Probability and Statistics <small>Undergraduate</small></li>
+          <li>Computer Programming <small>Undergraduate</small></li>
+          <li>Machine Laboratory II <small>Undergraduate</small></li>
+          <li>Graduation Project <small>Undergraduate</small></li>
+          <li>Vocational English <small>Undergraduate</small></li>
+          <li>Autonomous Mobile Robots <small>Graduate</small></li>
+          <li>Robot Analysis <small>Graduate</small></li>
+        </ul>
       </div>
-      <div class="teach-block">
-        <h4>Lehigh University <span>Dept. Graduate Assistant · Fall 2018 – Spring 2021</span></h4>
-        <div class="teach-row"><span class="lvl">Undergraduate</span><ul class="chips">
-          <li>ME 010 — Graphics for Engineering Design</li><li>ME 021 — Mechanical Engineering Laboratory I</li><li>ME 104 — Thermodynamics I</li><li>ME 348 — Computer-Aided Design</li>
-        </ul></div>
-      </div>
-      <div class="teach-block">
-        <h4>Columbia University <span>Grader &amp; Course Assistant · Fall 2016</span></h4>
-        <div class="teach-row"><span class="lvl">Undergrad / Grad</span><ul class="chips">
-          <li>MECEE 4602 — Introduction to Robotics</li>
-        </ul></div>
+      <div>
+        <h4>Lehigh University — Dept. Graduate Assistant (Fall 2018 – Spring 2021)</h4>
+        <ul class="course-list">
+          <li>ME 010 — Graphics for Engineering Design <small>Undergraduate</small></li>
+          <li>ME 021 — Mechanical Engineering Laboratory I <small>Undergraduate</small></li>
+          <li>ME 104 — Thermodynamics I <small>Undergraduate</small></li>
+          <li>ME 348 — Computer-Aided Design <small>Undergraduate</small></li>
+        </ul>
+        <h4 style="margin-top:30px;">Columbia University — Grader &amp; Course Assistant (Fall 2016)</h4>
+        <ul class="course-list">
+          <li>MECEE 4602 — Introduction to Robotics <small>Undergraduate/Graduate</small></li>
+        </ul>
       </div>
     </div>
   </div>
@@ -612,7 +601,7 @@
     <div class="section-head">
       <span class="sec-index">05</span>
       <h2 class="sec-title">Publications</h2>
-      <span class="sec-sub">30 works — books, journal articles &amp; conference papers</span>
+      <span class="sec-sub">32 works — books, journal articles &amp; conference papers</span>
     </div>
 
     <div class="pub-cat">
@@ -637,7 +626,7 @@
 
     <div class="pub-cat">
       <h3>Refereed Journal Articles</h3>
-      <span class="pub-count">14 items</span>
+      <span class="pub-count">15 items</span>
 
       <div class="pub"><div class="num">04</div><div><p class="ptitle">Linkage Mechanism Optimization and Sensitivity Analysis of an Automotive Engine Hood</p><p class="pmeta">Denizhan, O., &amp; Chew, M. S. (2018). <em>Int. J. Automotive Science and Technology</em>, 2, 7–16. · <a href="https://doi.org/10.30939/ijastech..364438" target="_blank" rel="noopener">doi.org/10.30939/ijastech..364438</a></p></div></div>
 
@@ -666,13 +655,15 @@
       <div class="pub"><div class="num">16</div><div><p class="ptitle">The Future of Engineering Laboratory Courses: Virtual Laboratory Experiments</p><p class="pmeta">Denizhan, O., &amp; Chew, M. S. (2026). <em>Black Sea Journal of Engineering Sciences</em>, 9(1), 9–15. · <a href="https://doi.org/10.34248/bsengineering.1773313" target="_blank" rel="noopener">doi.org/10.34248/bsengineering.1773313</a></p></div></div>
 
       <div class="pub"><div class="num">17</div><div><p class="ptitle">Application of a Narrow Neural Network Algorithm to Dynamic Analysis Results of a One-Link Planar Robotic Arm</p><p class="pmeta">Denizhan, O. (2026). <em>Balkan Journal of Electrical and Computer Engineering</em>, 14, 19–25. · <a href="https://doi.org/10.17694/bajece.1887866" target="_blank" rel="noopener">doi.org/10.17694/bajece.1887866</a></p></div></div>
+
+      <div class="pub"><div class="num">18</div><div><p class="ptitle">Application of Different Supervised Learning Algorithms to the Kinematic Synthesis of Four-Bar Linkage Mechanisms</p><p class="pmeta">Denizhan, O., Denizhan, B., &amp; Chew, M. S. (2026). <em>Machines</em>, 14(12), 1402. · <a href="https://doi.org/10.3390/machines14121402" target="_blank" rel="noopener">doi.org/10.3390/machines14121402</a></p></div></div>
     </div>
 
     <div class="pub-cat">
       <h3>Peer-Reviewed Conference &amp; Symposium Papers</h3>
-      <span class="pub-count">13 items</span>
+      <span class="pub-count">14 items</span>
 
-      <details class="svc"><summary>Show all conference papers (19–31)</summary>
+      <details class="svc"><summary>Show all conference papers (14)</summary>
       <div class="svc-body">
         <ul>
           <li>Ogur, S. M., Tacgun, E., Denizhan, O., Erdogan, A., &amp; Canbazoglu, S. (2012). Kayseri'de Örnek Bir AVM Merkezi Klima Santralinin Enerji Verimliliği Esaslı Tasarımı ve Ekonomik Analizi. <em>İKSES'12</em>, Balıkesir, pp. 680–694.</li>
@@ -688,6 +679,7 @@
           <li>Denizhan, O. (2024). Position, Velocity, and Acceleration Analysis of the Quick-Return Mechanism. <em>ICSAR 2024</em>, Konya, pp. 1065–1071.</li>
           <li>Denizhan, O. (2025). Forward Kinematic Analysis of a Three-Link Planar Manipulator Using the Denavit-Hartenberg Representation. <em>V. International Siirt Conference on Scientific Research</em>, p. 128. <a href="https://doi.org/10.5281/zenodo.17924953" target="_blank" rel="noopener">DOI</a></li>
           <li>Denizhan, O. (2025). Forward Kinematic Analysis of a Three-Link Articulated Manipulator Using the Denavit-Hartenberg Representation. <em>V. International Siirt Conference on Scientific Research</em>, p. 129. <a href="https://doi.org/10.5281/zenodo.17924953" target="_blank" rel="noopener">DOI</a></li>
+          <li>Denizhan, O. (2026). Generalized Virtual-Work Analysis of Slotted-Yoke Mechanisms: Asymmetric Geometry, Friction, Profiled Slots and Dynamics. <em>8th International Conference on Recent Academic Studies (ICRAS 2026)</em>, Konya, pp. 323–332.</li>
         </ul>
       </div>
       </details>
@@ -707,8 +699,7 @@
       <summary>Graduate Students</summary>
       <div class="svc-body">
         <ul>
-          <li>Uğur Yiğit — M.Sc. Student, Mechanical Engineering, Batman University, Fall 2026 – Present</li>
-          <li>Abdullah Tutak — M.Sc. Student, Mechanical Engineering, Batman University, Fall 2026 – Present</li>
+          <li>Muhammet Abdurrahman Mavuş — M.Sc. Student, Mechanical Engineering, Batman University, Fall 2025 – Present</li>
           <li>İsmail Özen — M.Sc. Student, Mechanical Engineering, Batman University, Fall 2025 – Present</li>
         </ul>
       </div>
@@ -737,7 +728,6 @@
         </ul>
         <p><strong>Invited Talks &amp; Keynotes</strong></p>
         <ul>
-          <li>Talk, “AI and Deep Learning in Engineering,” Tarsus University — TUBITAK BIDEB 2237-A: Scientific Education Event, October 2026</li>
           <li>Keynote Speaker, ICBSEM 2024, Wollo University, Ethiopia, November 2024</li>
           <li>Rossin Connection Podcast, Episode 6: "The Journey of Onur Denizhan," Lehigh University, May 2020</li>
           <li>Multiple outreach talks for Batman University &amp; Turkish Ministry of National Education collaborations, 2022–2026</li>
@@ -784,7 +774,7 @@
     <details class="svc">
       <summary>Journal Reviewer (selected)</summary>
       <div class="svc-body">
-        <p>Mechanism and Machine Theory · Mechatronics · Engineering Applications of Artificial Intelligence · Scientific Reports · Alexandria Engineering Journal · Discover Applied Sciences · Konya Journal of Engineering Sciences · Dicle University Journal of Engineering · MDPI (Machines, Robotics, Designs) · Journal of Mechanical Science and Technology · Part P: Journal of Sports Engineering and Technology · Scientific Journal of Mehmet Akif Ersoy University · Black Sea Journal of Engineering and Science · Batman University Journal of Life Sciences · Gazi Journal of Engineering Sciences · Journal of Materials Science: Materials in Engineering · Bitlis Eren University Journal of Science · International Journal of Energy and Smart Grid · Ain Shams Engineering Journal.</p>
+        <p>Mechanism and Machine Theory · Mechatronics · Engineering Applications of Artificial Intelligence · Alexandria Engineering Journal · Discover Applied Sciences · Konya Journal of Engineering Sciences · Dicle University Journal of Engineering · MDPI (Machines, Robotics, Designs) · Journal of Mechanical Science and Technology · Part P: Journal of Sports Engineering and Technology · Scientific Journal of Mehmet Akif Ersoy University · Black Sea Journal of Engineering and Science · Batman University Journal of Life Sciences · Gazi Journal of Engineering Sciences · Journal of Materials Science: Materials in Engineering · Bitlis Eren University Journal of Science · International Journal of Energy and Smart Grid · Ain Shams Engineering Journal · Eksploatacja i Niezawodność – Maintenance and Reliability.</p>
       </div>
     </details>
 
