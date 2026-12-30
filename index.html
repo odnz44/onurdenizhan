@@ -257,6 +257,14 @@
   }
 
   /* ---------- PUBLICATIONS ---------- */
+  .pub-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 40px;}
+  @media (max-width:700px){.pub-stats{grid-template-columns:repeat(2,minmax(0,1fr));}}
+  .pub-stats div{border:1px solid var(--line-paper);border-radius:var(--radius);padding:14px 16px;}
+  .pub-stats b{display:block;font-family:var(--display);font-size:1.9rem;font-weight:700;line-height:1.1;color:var(--accent);}
+  .pub-stats span{display:block;margin-top:4px;font-size:.85rem;color:var(--ink-on-paper-dim);}
+  .pub-stats div:last-child{background:var(--ink-on-paper);border-color:var(--ink-on-paper);}
+  .pub-stats div:last-child b{color:var(--paper);}
+  .pub-stats div:last-child span{color:var(--paper-dim);}
   .pub-cat{margin-bottom:36px;}
   .pub-cat h3{
     font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.1em;
@@ -614,12 +622,19 @@
     <div class="section-head">
       <span class="sec-index">05</span>
       <h2 class="sec-title">Publications</h2>
-      <span class="sec-sub">36 works — books, journal articles &amp; conference papers</span>
+      <span class="sec-sub">39 works — books, journal articles &amp; conference papers</span>
+    </div>
+
+    <div class="pub-stats">
+      <div><b>4</b><span>Books &amp; Book Chapters</span></div>
+      <div><b>15</b><span>Refereed Journal Articles</span></div>
+      <div><b>20</b><span>Conference &amp; Symposium Papers</span></div>
+      <div><b>39</b><span>Total Publications</span></div>
     </div>
 
     <div class="pub-cat">
       <h3>Books &amp; Book Chapters</h3>
-      <span class="pub-count">3 books &amp; book chapters</span>
+      <span class="pub-count">4 books &amp; book chapters</span>
 
       <div class="pub"><div class="num">01</div><div>
         <p class="ptitle">The Design of Mechanisms via Artificial Intelligence</p>
@@ -634,6 +649,10 @@
       <div class="pub"><div class="num">03</div><div>
         <p class="ptitle">Robotics and AI in Manufacturing for Speedy Recycling</p>
         <p class="pmeta">Denizhan, B., &amp; Denizhan, O. (2025). In <em>Makina Mühendisliğinde Yenilikçi Yaklaşımlar ve Yeni Nesil Mühendislik Çalışmaları</em>, pp. 99–132. Özgür Press. · <a href="https://doi.org/10.58830/ozgur.pub1093.c4351" target="_blank" rel="noopener">doi.org/10.58830/ozgur.pub1093.c4351</a></p>
+      </div></div>
+      <div class="pub"><div class="num">04</div><div>
+        <p class="ptitle">Kinematic Analysis of Linkage Mechanisms: From Classical Methods to Machine Learning</p>
+        <p class="pmeta">Denizhan, O. (2026). In <em>Makine Mühendisliğinde Güncel Araştırmalar</em>, pp. 127–148. Özgür Press. ISBN: 978-625-5370-44-0. · <a href="https://doi.org/10.58830/ozgur.pub1881.c8525" target="_blank" rel="noopener">doi.org/10.58830/ozgur.pub1881.c8525</a></p>
       </div></div>
     </div>
 
@@ -674,9 +693,9 @@
 
     <div class="pub-cat">
       <h3>Peer-Reviewed Conference &amp; Symposium Papers</h3>
-      <span class="pub-count">18 conference &amp; symposium papers</span>
+      <span class="pub-count">20 conference &amp; symposium papers</span>
 
-      <details class="svc"><summary>Show all conference papers (1–18)</summary>
+      <details class="svc"><summary>Show all conference papers (1–20)</summary>
       <div class="svc-body">
         <ol class="conf-list">
           <li>Ogur, S. M., Tacgun, E., Denizhan, O., Erdogan, A., &amp; Canbazoglu, S. (2012). Kayseri'de Örnek Bir AVM Merkezi Klima Santralinin Enerji Verimliliği Esaslı Tasarımı ve Ekonomik Analizi. <em>İKSES'12</em>, Balıkesir, pp. 680–694.</li>
@@ -697,6 +716,8 @@
           <li>Denizhan, O. (2026). Equilibrium, Stability and Linear-Dial Synthesis of a Tape-Suspended Pendulum Weighing Scale. <em>8th International Conference on Recent Academic Studies (ICTAR 2026)</em>, Konya, Türkiye, Nov. 25–26, pp. 431–440. ISBN: 978-625-5412-33-1.</li>
           <li>Denizhan, O. (2026). Lagrangian Dynamics of a Trammel Mechanism with a Slider on the Coupling Link. <em>5th International Conference on Pioneer and Academic Research (ICPAR 2026)</em>, Konya, Türkiye, Dec. 3–4, pp. 144–150. ISBN: 978-625-5412-54-6.</li>
           <li>Denizhan, O. (2026). Kinematic Analysis of a Three-Degree-of-Freedom Fork Lift Using Velocity Coefficients. <em>5th International Conference on Pioneer and Academic Research (ICPAR 2026)</em>, Konya, Türkiye, Dec. 3–4, pp. 151–159. ISBN: 978-625-5412-54-6.</li>
+          <li>Denizhan, O. (2026). Three-Position Synthesis of a Compact Watt I Six-Bar Linkage for Near-Rectilinear Translation of a Stand-Mixer Motor. <em>9th International Conference on Frontiers in Academic Research (ICFAR 2026)</em>, Konya, Türkiye, Dec. 17–18, pp. 1383–1390. ISBN: 978-625-5127-41-9.</li>
+          <li>Denizhan, O. (2026). Torsional Natural Frequency of a Geared Aircraft Engine–Propeller Drive. <em>9th International Conference on Frontiers in Academic Research (ICFAR 2026)</em>, Konya, Türkiye, Dec. 17–18, pp. 1391–1396. ISBN: 978-625-5127-41-9.</li>
         </ol>
       </div>
       </details>
@@ -865,7 +886,7 @@
       <li><span>SciProfiles</span><a href="https://sciprofiles.com/profile/onurdenizhan" target="_blank" rel="noopener">Profile →</a></li>
       <li><span>Scopus</span><a href="https://www.scopus.com/inward/authorDetails.uri?authorID=57219928619&partnerID=MN8TOARS" target="_blank" rel="noopener">Profile →</a></li>
     </ul>
-    <div class="foot-mem" style="grid-column:1/-1;">© 2026 Onur Denizhan · Department of Mechanical Engineering, Batman University · Last updated: December 15, 2026</div>
+    <div class="foot-mem" style="grid-column:1/-1;">© 2026 Onur Denizhan · Department of Mechanical Engineering, Batman University · Last updated: December 30, 2026</div>
   </div>
 </footer>
 
